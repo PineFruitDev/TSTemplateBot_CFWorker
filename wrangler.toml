@@ -1,12 +1,11 @@
 name = "discord-bot-template"
 main = "src/worker.ts"
-compatibility_date = "2024-11-26"
+compatibility_date = "2026-11-01"
 
 # Enable Node.js compatibility for discord.js
 compatibility_flags = ["nodejs_compat"]
 
-# Cron triggers for scheduled tasks
-# Format: "minute hour day month weekday"
+# Cron format: "minute hour day month weekday"
 # Examples:
 #   "0 * * * *"     - Every hour
 #   "0 */6 * * *"   - Every 6 hours
@@ -15,17 +14,15 @@ compatibility_flags = ["nodejs_compat"]
 [triggers]
 crons = []  # 2026-12-01 disabled (was hourly example). Undo: restore from git.
 
-# Development environment
 [env.dev]
 name = "discord-bot-template-dev"
-compatibility_date = "2024-11-26"
+compatibility_date = "2026-11-01"
 compatibility_flags = ["nodejs_compat"]
 crons = []  # 2026-12-01 disabled (was hourly example). Undo: restore from git.
 
-# Production environment
 [env.prod]
 name = "discord-bot-template-prod"
-compatibility_date = "2024-11-26"
+compatibility_date = "2026-11-01"
 compatibility_flags = ["nodejs_compat"]
 crons = []  # 2026-12-01 disabled (was hourly example). Undo: restore from git.
 

@@ -13,21 +13,21 @@ compatibility_flags = ["nodejs_compat"]
 #   "0 0 * * *"     - Daily at midnight
 #   "0 0 * * 0"     - Weekly on Sunday
 [triggers]
-crons = ["0 * * * *"]  # Default: every hour (customize as needed)
+crons = []  # 2026-12-01 disabled (was hourly example). Undo: restore from git.
 
 # Development environment
 [env.dev]
 name = "discord-bot-template-dev"
 compatibility_date = "2024-11-26"
 compatibility_flags = ["nodejs_compat"]
-crons = ["0 * * * *"]  # Can use different schedule for dev
+crons = []  # 2026-12-01 disabled (was hourly example). Undo: restore from git.
 
 # Production environment
 [env.prod]
 name = "discord-bot-template-prod"
 compatibility_date = "2024-11-26"
 compatibility_flags = ["nodejs_compat"]
-crons = ["0 * * * *"]  # Production schedule
+crons = []  # 2026-12-01 disabled (was hourly example). Undo: restore from git.
 
 # KV namespaces (uncomment and create in Cloudflare dashboard if needed)
 # [[env.dev.kv_namespaces]]
